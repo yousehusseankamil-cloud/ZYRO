@@ -1,4 +1,14 @@
-# ZYRO
+<div align="center">
+
+<img src="HERO BANNER ZYRO.JPG" alt="ZYRO LOGO" width="150"/>
+  <h1>ZYRO</h1>
+  <p><strong>one Ecosystem. All Your Devices.</strong></p>
+  <p>
+    A smarter way to connect, manage, and synchronize
+     your personal devices in one ecosystem. 
+    <p>
+</div>
+    # ZYRO
 
 One Ecosystem. All Your Devices.
 
