@@ -1,13 +1,7 @@
-<div align="center">
-
-<img src="HERO BANNER ZYRO.JPG" alt="ZYRO LOGO" width="150"/>
-  <h1>ZYRO</h1>
-  <p><strong>one Ecosystem. All Your Devices.</strong></p>
-  <p>
+<<div align="center">  <img src="HERO BANNER ZYRO.jpg" alt="ZYRO Hero Banner" width="100%"/>  <br/>  <img src="ZYRO LOGO.jpg" alt="ZYRO Logo" width="150"/>  <h1>ZYRO</h1>  <p><strong>One Ecosystem. All Your Devices.</strong></p>  <p>
     A smarter way to connect, manage, and synchronize
-     your personal devices in one ecosystem. 
-    <p>
-</div>
+    your personal devices in one ecosystem.
+  </p></div>---
     # ZYRO
 
 One Ecosystem. All Your Devices.
